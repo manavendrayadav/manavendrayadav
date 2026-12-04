@@ -9,13 +9,13 @@
 ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### Security Engineer → Architect &nbsp;|&nbsp; Automation Builder &nbsp;|&nbsp; AI/LLM Security &nbsp;|&nbsp; ICS/OT
+### Security Engineer → Architect &nbsp;|&nbsp; Automation Builder &nbsp;|&nbsp; AI/LLM Security
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/manavendrayadav)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manavendrayadav2@gmail.com)
 [![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/manavendra)
-[![Admytek](https://img.shields.io/badge/Admytek-admytek.in-0D1117?style=flat-square&logo=googlechrome&logoColor=white)](https://admytek.in)
-[![ICSORA](https://img.shields.io/badge/ICSORA-OT%20Training%20Platform-FF6B35?style=flat-square)](https://icsora.admytek.in/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-cybermanav.pages.dev-0D1117?style=flat-square&logo=googlechrome&logoColor=white)](https://cybermanav.pages.dev/)
+[![ICSORA](https://img.shields.io/badge/ICSORA-OT%20Training%20Platform-FF6B35?style=flat-square)](https://icsora.com/)
 [![Profile Views](https://komarev.com/ghpvc/?username=manavendrayadav&label=Profile+Views&color=0e75b6&style=flat-square)](https://github.com/manavendrayadav)
 
 </div>
@@ -68,7 +68,7 @@ Open to:         Security Architect · Senior SecEng · Security Automation Cons
 ---
 
 ### 🟠 [DVLA-VITE — Damn Vulnerable LLM Agent](https://github.com/manavendrayadav/DVLA-VITE)
-> Production-grade LLM vulnerability CTF platform simulating a government vehicle enquiry system. Demonstrates real-world attack classes from OWASP LLM Top 10 2025.
+> LLM vulnerability CTF platform simulating a government vehicle enquiry system. Demonstrates real-world attack classes from OWASP LLM Top 10 2025.
 
 - Engineered attack labs: Prompt Injection · Sensitive Data Disclosure · Excessive Agency attacks
 - Defensive controls: semantic filtering · PoLP API tokenization · containerized prompt guardrails
@@ -78,7 +78,7 @@ Open to:         Security Architect · Senior SecEng · Security Automation Cons
 
 ---
 
-### 🟡 [ICSORA — Interactive OT Security Training Platform](https://icsora.admytek.in/)
+### 🟡 [ICSORA — Interactive OT Security Training Platform](https://icsora.com/)
 > Simulation platform replicating industrial attack scenarios for hands-on defender training. Covers 7 ICS protocols, MITRE ATT&CK for ICS, IEC 62443 controls, and 5 real industry incident scenarios.
 
 - Realistic ICS/OT attack paths with operational visibility
