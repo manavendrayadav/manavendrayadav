@@ -67,14 +67,14 @@ Open to:         Cloud Security Engineer · Security Automation Engineer · Remo
 
 ---
 
-### 🟠 [DVLA-VITE — Damn Vulnerable LLM Agent](https://github.com/manavendrayadav/DVLA-VITA)
-> LLM vulnerability CTF platform simulating a government vehicle enquiry system. Demonstrates real-world attack classes from OWASP LLM Top 10 2025.
+### 🟠 [DVLA-VITA — Vulnerable Intelligent Travel Agent](https://github.com/manavendrayadav/DVLA-VITA)
+> An intentionally vulnerable travel-booking AI agent for hands-on LLM security education.
 
-- Engineered attack labs: Prompt Injection · Sensitive Data Disclosure · Excessive Agency attacks
-- Defensive controls: semantic filtering · PoLP API tokenization · containerized prompt guardrails
-- Bridges gap between theoretical AI security concepts and practical exploitation/defense
+- Three CTF challenges covering indirect prompt injection, privileged parameter abuse, and tool scope creep
+- Demonstrates risks from untrusted content and over-permissioned agent tools
+- Educational use only; not suitable for production
 
-`React` · `Vite` · `Python` · `Docker` · `LangChain` · `OWASP LLM 2025`
+`Python` · `Streamlit` · `LangChain` · `OWASP LLM`
 
 ---
 
