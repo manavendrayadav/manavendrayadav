@@ -40,8 +40,8 @@ Open to:         Security Architect · Senior SecEng · Security Automation Cons
 
 | What I Built | Measurable Outcome |
 |---|---|
-| Serverless SOAR: Purview DLP → Azure Functions → ServiceNow | **~70% reduction** in duplicate incident tickets via Azure Table Storage dedup |
-| Python/Streamlit → Rapid7 → ServiceNow automation | **~1,500 min/month** of manual ticketing eliminated — hours to seconds |
+| Serverless SOAR: Purview DLP → Azure Functions → ServiceNow | Automated incident creation and deduplication using Azure Table Storage |
+| Python/Streamlit → Rapid7 → ServiceNow automation | Automated vulnerability ticket creation through ServiceNow |
 | Advanced KQL + SPL detection engineering | **~40% reduction** in Mean Time to Identify critical findings |
 | Splunk SIEM coverage across global server fleet | **>99% log coverage** maintained across 40+ country estate |
 | Security posture management across 5,000+ servers | **30% improvement** in security KPI attainment |
@@ -67,7 +67,7 @@ Open to:         Security Architect · Senior SecEng · Security Automation Cons
 
 ---
 
-### 🟠 [DVLA-VITE — Damn Vulnerable LLM Agent](https://github.com/manavendrayadav/DVLA-VITE)
+### 🟠 [DVLA-VITE — Damn Vulnerable LLM Agent](https://github.com/manavendrayadav/DVLA-VITA)
 > LLM vulnerability CTF platform simulating a government vehicle enquiry system. Demonstrates real-world attack classes from OWASP LLM Top 10 2025.
 
 - Engineered attack labs: Prompt Injection · Sensitive Data Disclosure · Excessive Agency attacks
@@ -90,7 +90,7 @@ Open to:         Security Architect · Senior SecEng · Security Automation Cons
 ---
 
 ### 🟢 [vuln-ticket-automator](https://github.com/manavendrayadav/vuln-ticket-automator)
-> Bulk vulnerability ticketing to ServiceNow via REST API. Replaced 1,500+ min/month of manual work.
+> Bulk vulnerability ticketing to ServiceNow via REST API. Streamlines vulnerability ticket creation and reduces manual work.
 
 `Python` · `Streamlit` · `Pandas` · `ServiceNow REST API`
 
