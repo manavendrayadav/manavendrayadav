@@ -9,7 +9,7 @@
 ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### Security Engineer → Architect &nbsp;|&nbsp; Automation Builder &nbsp;|&nbsp; AI/LLM Security
+### Cloud Security Engineer &nbsp;|&nbsp; Security Automation &nbsp;|&nbsp; SIEM
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/manavendrayadav)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manavendrayadav2@gmail.com)
@@ -24,29 +24,29 @@
 
 ## Who I Am
 
-**(ISC)² SSCP-certified Security Engineer** building toward **Security Architect** — 4+ years hardening enterprise-scale infrastructure at **Norsk Hydro**, a global industrial company operating across **40+ countries** in a post-LockerGoga environment.
+**SSCP-certified Cloud Security Engineer** focused on **security automation and SIEM** — 4+ years hardening enterprise-scale infrastructure at **Norsk Hydro**, a global industrial company operating across **40+ countries** in a post-LockerGoga environment.
 
 I don't just run tools. I build the pipelines, the platforms, and the detections that make security work at scale — then I ship them as open-source tools for the community.
 
 ```
-Current focus:   Enterprise Security Architecture · SIEM Engineering · AI/LLM Security · ICS/OT
-Next milestone:  Security Architect — designing systems, not just operating them
-Open to:         Security Architect · Senior SecEng · Security Automation Consulting
+Current focus:   Cloud Security · Security Automation · SIEM · Zero Trust
+Growth focus:    Cloud security engineering · Detection and response · AI security
+Open to:         Cloud Security Engineer · Security Automation Engineer · Remote / Hybrid India
 ```
 
 ---
 
 ## Impact at Norsk Hydro (40+ Countries, 5,000+ Servers)
 
-| What I Built | Measurable Outcome |
+| What I Built | Contribution |
 |---|---|
 | Serverless SOAR: Purview DLP → Azure Functions → ServiceNow | Automated incident creation and deduplication using Azure Table Storage |
 | Python/Streamlit → Rapid7 → ServiceNow automation | Automated vulnerability ticket creation through ServiceNow |
-| Advanced KQL + SPL detection engineering | **~40% reduction** in Mean Time to Identify critical findings |
-| Splunk SIEM coverage across global server fleet | **>99% log coverage** maintained across 40+ country estate |
-| Security posture management across 5,000+ servers | **30% improvement** in security KPI attainment |
-| Claroty SRA/EMC Zero Trust on global ICS/OT sites | **Zero unauthorized remote-access incidents** post-deployment |
-| PowerShell automation: endpoint hardening + software deployment | **~50% reduction** in deployment time |
+| Advanced KQL + SPL detection engineering | Supported detection and investigation of security findings |
+| Splunk SIEM coverage across global server fleet | Supported log collection and SIEM coverage |
+| Security posture management across 5,000+ servers | Supported security compliance and posture management |
+| Claroty SRA/EMC Zero Trust on global ICS/OT sites | Administered secure remote-access controls |
+| PowerShell automation: endpoint hardening + software deployment | Automated endpoint deployment and hardening |
 
 **Recognition:** 🏅 Norsk Hydro GBS Star Award 2025 — Top Individual Contributor, Global Business Services
 
